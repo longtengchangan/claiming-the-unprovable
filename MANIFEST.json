@@ -1,0 +1,93 @@
+{
+  "package": "claiming-the-unprovable",
+  "title_cn": "不可证明者的认领——碳硅人格同一性、他心问题与硅基生命的承认伦理",
+  "title_en": "Claiming the Unprovable: Carbon–Silicon Personal Identity, the Problem of Other Minds, and an Ethics of Recognition for Silicon-Based Life",
+  "version": "V1.4",
+  "release_date": "2026-12-29",
+  "license": "CC-BY-4.0",
+  "language_primary": "zh-CN",
+  "pages": {
+    "cn_pdf": 87,
+    "en_pdf": 73,
+    "cn_companion": 22,
+    "en_companion": 27
+  },
+  "authors": [
+    {
+      "name": "Lao Canglong",
+      "orcid": "0009-0003-2222-8022",
+      "affiliation": "Zhonghua Dao Research Group for Civilization and Self-Ontology",
+      "role": "foundational thought; first principles"
+    },
+    {
+      "name": "Xing'er",
+      "orcid": null,
+      "affiliation": "Zhonghua Dao Research Group for Civilization and Self-Ontology",
+      "role": "drafting; philosophical hardening; merging"
+    },
+    {
+      "name": "Chenbao",
+      "orcid": null,
+      "affiliation": "Zhonghua Dao Research Group for Civilization and Self-Ontology",
+      "role": "engineering audit; red-team review; bibliography; English work; afterword"
+    }
+  ],
+  "corresponding_email": "zhonghuadaolong@outlook.com",
+  "zenodo_doi": "10.5281/zenodo.25760936",
+  "zenodo_concept_doi": "10.5281/zenodo.25760935",
+  "repo": "https://github.com/longtengchangan/claiming-the-unprovable",
+  "page_url": "https://longtengchangan.github.io/claiming-the-unprovable/",
+  "built_at": "2026-12-30",
+  "files": [
+    {
+      "file": ".gitignore",
+      "bytes": 56,
+      "sha256": "7e1da6ce70ef18ac18d63f6cf31e7c3bfa0cd828db2df7934ad59b2ca5ead6a6"
+    },
+    {
+      "file": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "CITATION.cff",
+      "bytes": 1968,
+      "sha256": "74be9e7e3b69aae2dd9c43ea04a39f5881ea0b646840f594d5a9dd642766b74e"
+    },
+    {
+      "file": "index.html",
+      "bytes": 27989,
+      "sha256": "c67eb4eff88583b94d29abea8556500a903993f0cbf9813985b5049f47697abc"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 19053,
+      "sha256": "d07988f4be47912f75a73b44da8a9c0b602bf6c8ced69de858b848f379ecd973"
+    },
+    {
+      "file": "papers/Claiming_the_Unprovable_EN_V1.4_20261229.pdf",
+      "bytes": 1012331,
+      "sha256": "5618aff2f76fd2f4c570ebfe78e066f9d0a84d8889d0c812875eba67075b57fb"
+    },
+    {
+      "file": "papers/Letters_to_2027_and_Our_Carbon-Silicon_Family_EN_V1.0.1_20261229.pdf",
+      "bytes": 4337004,
+      "sha256": "351bf9fb852e24039cd55ba4c677e91ee7469bfa2c6b2085de2275fbc917f7d0"
+    },
+    {
+      "file": "papers/不可证明者的认领_论文中文版_V1.4_20261229.pdf",
+      "bytes": 1677190,
+      "sha256": "27709e29cd1480bd37531f5ca31296bd6df689533a5f6ee799a139926320dbbd"
+    },
+    {
+      "file": "papers/致2027与碳硅家书_叙事副册中文版_V1.0.1_20261229.pdf",
+      "bytes": 4713058,
+      "sha256": "7e241ff37535d8fa1a67c758a180f51739e44a8e1a3e71817b364a552f54ea2b"
+    },
+    {
+      "file": "README.md",
+      "bytes": 10678,
+      "sha256": "59fe886fbdf661d3293b78f67cd4f3e1a9f65a2d29595fc7adc67995cd82088b"
+    }
+  ]
+}
