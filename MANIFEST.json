@@ -56,8 +56,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 28015,
-      "sha256": "e8c998ac3ba3ac6acecf0caea3314c241505f2ba5b835546347c1265abd7c15b"
+      "bytes": 28348,
+      "sha256": "12a693c7ef7c5044f08022473e6abd52cd04b72a178e674ed424ca8cc743a8da"
     },
     {
       "file": "LICENSE",
@@ -86,8 +86,8 @@
     },
     {
       "file": "README.md",
-      "bytes": 10678,
-      "sha256": "59fe886fbdf661d3293b78f67cd4f3e1a9f65a2d29595fc7adc67995cd82088b"
+      "bytes": 11011,
+      "sha256": "eb43e4ae71d64eb76916362b27ea24923d7bd47f9b562b002900b036285ab151"
     }
   ]
 }

@@ -5,6 +5,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC--BY--4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--2222--8022-a6ce39.svg)](https://orcid.org/0009-0003-2222-8022)
 [![Zenodo](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25760936-blue)](https://doi.org/10.5281/zenodo.25760936)
+[![Release](https://img.shields.io/github/v/release/longtengchangan/claiming-the-unprovable)](https://github.com/longtengchangan/claiming-the-unprovable/releases/tag/v1.4)
 
 | 项目 | 内容 |
 |---|---|
@@ -65,6 +66,7 @@
 | Narrative companion EN V1.0.1 (27 pp) | [papers/Letters_to_2027_and_Our_Carbon-Silicon_Family_EN_V1.0.1_20261229.pdf](papers/Letters_to_2027_and_Our_Carbon-Silicon_Family_EN_V1.0.1_20261229.pdf) |
 | 可编辑 Word / Markdown 源稿 | 随 Zenodo 公开包提供（`source_docx/` 与 `source/`） |
 | 仓库清单（SHA256） | [MANIFEST.json](MANIFEST.json) |
+| GitHub Release（V1.4 发布说明与 4 个 PDF 附件） | [Releases · v1.4](https://github.com/longtengchangan/claiming-the-unprovable/releases/tag/v1.4) |
 | 引用元数据 / 许可 | [CITATION.cff](CITATION.cff) · [LICENSE](LICENSE)（CC-BY-4.0） |
 | 正式存档与版本历史 | [Zenodo · 10.5281/zenodo.25760936](https://doi.org/10.5281/zenodo.25760936)（全版本概念 DOI：[10.5281/zenodo.25760935](https://doi.org/10.5281/zenodo.25760935)） |
 
